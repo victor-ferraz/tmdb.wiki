@@ -1,4 +1,4 @@
-# Tile Muon Digitizer Board
+# TileMuon Digitizer Board
 
 TileMuon is the name of project in ATLAS Experiment that aim to reduce the  muon  trigger  rate  due  to  slow  charged  particles (protons),  which interact with the muon detector in  the  end-cap  region,  by  using  the  TileCal  outermost layer  signal  in  the  extended  barrel  region  during  LHC Run 2 and Run 3.  Protons emerging from the end-cap toroid and beam shielding were the main source of trigger background for the muon end-cap trigger chambers.
 
